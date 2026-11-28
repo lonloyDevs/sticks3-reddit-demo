@@ -1,1 +1,9 @@
+REM M5StickS3 Bruce BadUSB
+REM Harmless keyboard test
 
+DELAY 1500
+STRING USB keyboard connected successfully!
+ENTER
+DELAY 500
+STRING Reddit demo is ready.
+ENTER
